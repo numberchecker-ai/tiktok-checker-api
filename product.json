@@ -35,7 +35,7 @@
     {
       "type": "tiktok",
       "name": "Number Checker",
-      "min": 2000,
+      "min": 1,
       "max": 10000000,
       "fields": [
         "number",
@@ -43,11 +43,14 @@
         "username",
         "uid"
       ],
-      "fields_note": "Live sample uses username and uid headers; it no longer uses the Chinese 用户名 header."
+      "fields_note": "Live sample uses username and uid headers; it no longer uses the Chinese 用户名 header.",
+      "product_id": 74,
+      "min_billable_numbers": 2000,
+      "available": true
     }
   ],
   "pricing_url": "https://numberchecker.ai/pricing",
   "maintainer": "NumberChecker",
   "license": "MIT",
-  "last_reviewed": "2026-08-18"
+  "last_reviewed": "2026-10-30"
 }
